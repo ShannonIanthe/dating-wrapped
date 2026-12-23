@@ -1,0 +1,39 @@
+{
+  "name": "dating-wrapped",
+  "version": "1.0.0",
+  "description": "MCP server: Spotify Wrapped, but for your love life. Point Claude at your Hinge data export and get your stats, a gentle roast and a shareable card.",
+  "type": "module",
+  "main": "dist/server.js",
+  "bin": {
+    "dating-wrapped": "dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "prepare": "npm run build",
+    "demo-data": "node dist/make-demo-data.js",
+    "test": "npm run build && node --test \"test/*.test.mjs\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "claude",
+    "model-context-protocol",
+    "hinge",
+    "dating",
+    "wrapped"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@fontsource/bowlby-one": "^5.3.1",
+    "@fontsource/dm-sans": "^5.3.1",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "fflate": "^0.8.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^5.9.3"
+  }
+}
